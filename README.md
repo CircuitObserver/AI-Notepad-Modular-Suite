@@ -17,7 +17,7 @@ A simple notepad built with Python and PyQt6. The suite integrates local asynchr
 Ensure your folder architecture matches the configuration tree layout below:
 
 ```text
-Notepad_Custom_V2/
+AI_notepad_Modular_Suite/
 ├── core_logic.py          # Multithreaded LLM Workers & Directory Paths
 ├── ui_components.py       # Syntax Highlighting Editor & Macro Creation Windows
 ├── main.py                # Main Application Logic, Stylesheet, & AI Manager
@@ -25,3 +25,7 @@ Notepad_Custom_V2/
 ├── app_icon.ico           # Application Desktop Icon Vector
 └── plugins/               # External Extension Directory
     └── find_replace.py    # Included Tab-Safe Find and Replace Utility
+```
+
+## Build
+You can use pyinstaller to package the app in to an executable file.
