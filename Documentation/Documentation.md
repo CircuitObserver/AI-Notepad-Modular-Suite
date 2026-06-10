@@ -1,6 +1,6 @@
 # Developer Documentation: Creating Custom Plugins
 
-This documentation serves as a comprehensive technical guide for developing, importing, and executing modular plugins for the AI Notepad++ Modular Suite.
+This documentation serves as a comprehensive technical guide for developing, importing, and executing modular plugins for the AI notepad Modular Suite.
 
 By adhering to the architectural layout, data structures, and context-locking mechanisms detailed below, any external developer or automated AI engine can write a fully compatible application extension.
 
