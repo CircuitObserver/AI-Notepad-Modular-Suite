@@ -1,6 +1,6 @@
 # AI notepad Modular Suite
 
-A highly polished, extensible, and professional multi-tab development environment built with Python and PyQt6. The suite integrates local asynchronous LLM execution (powered by Ollama) with a dynamic, drag-and-drop plugin engine that prevents context leaks during active file switching.
+A simple notepad built with Python and PyQt6. The suite integrates local asynchronous LLM execution (powered by Ollama) with a dynamic, drag-and-drop plugin engine that prevents context leaks during active file switching.
 
 ## Key Features
 
